@@ -1,0 +1,114 @@
+.how-it-works-container {
+  background-color: black;
+  border-radius: 40px;
+  padding: 40px 30px;
+  width: 90%;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+.how-main-heading {
+  color: white;
+  text-align: center;
+  font-size: 42px;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+/* CARD LAYOUT */
+.how-it-work-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  color: white;
+}
+
+.how-it-work-card.reverse {
+  flex-direction: row-reverse;
+}
+
+/* TEXT BLOCK */
+.how-text-block {
+  flex: 1;
+}
+
+.how-text-block p {
+  font-size: 20px;
+  line-height: 28px;
+  margin-top: 10px;
+}
+
+/* STEP BOX */
+.step-box {
+  background-color: #69A836;
+  width: fit-content;
+  padding: 6px 14px;
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: bold;
+  text-align: center;
+}
+
+/* IMAGE BLOCK */
+.how-img-block {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.how-img-block img {
+  width: 90%;
+  max-width: 300px;
+  border-radius: 20px;
+  display: block;
+}
+
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 900px) {
+  .how-it-work-card,
+  .how-it-work-card.reverse {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .how-text-block p {
+    font-size: 18px;
+  }
+
+  .how-img-block img {
+    width: 70%;
+  }
+}
+
+@media (max-width: 500px) {
+  .how-main-heading {
+    font-size: 32px;
+  }
+
+  .how-text-block p {
+    font-size: 16px;
+  }
+
+  .how-img-block img {
+    width: 100%;
+  }
+}
+
+/* DOTTED CONNECTOR LINE */
+.connector-line {
+  width: 100%;
+  height: 50px;
+  display: flex;
+  justify-content: center;
+}
+
+.connector-line::after {
+  content: "";
+  width: 2px;
+  height: 100%;
+  border-right: 2px dotted #69A836; /* green dotted line */
+}

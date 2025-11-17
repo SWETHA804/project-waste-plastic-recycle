@@ -1,0 +1,30 @@
+.recoverd-metels-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+}
+
+.recoverd-metels-heading{
+    color: #08872A;
+    text-align: center;
+    margin-top: 20px;
+    font-size: 40px;
+}
+
+.recoverd-image{
+    margin-left: 110px;
+}
+
+.recoverd-image1{
+    margin-left: 120px;
+}
+
+.recovered-main-container{
+    padding: 10px;
+    width: 80%;
+}
+
+.rec-image{
+    height: 120px;
+}

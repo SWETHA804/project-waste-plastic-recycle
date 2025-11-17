@@ -1,0 +1,138 @@
+/* MAIN PAGE WRAPPER */
+.home-main-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 40px;
+  width: 100%;
+}
+
+/* HERO SECTION */
+.home-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 60px;
+  width: 100%;
+  margin-top: 20px;
+}
+
+/* LEFT IMAGE */
+.home-left-container {
+  display: flex;
+  justify-content: center;
+}
+
+.home-first-image {
+  width: 340px;
+  height: auto;
+  border-radius:80px 80px 00px 80px;
+  transform: rotate(-10deg);
+}
+
+/* CENTER TEXT */
+.home-middle-container {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.main-title {
+  font-size: 72px;
+  font-weight: 700;
+}
+
+.recycle-row {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.sub-title {
+  font-size: 72px;
+  font-weight: 700;
+}
+
+.making-shoe {
+  margin-top: 20px;
+  background: black;
+  color: white;
+  padding: 8px 20px;
+  font-size: 70px;
+  font-weight: 700;
+  border-radius: 14px;
+  transform: rotate(-5deg);
+  letter-spacing: 1px;
+}
+
+/* RIGHT SIDE */
+.home-right-container {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.right-container-1 {
+  display: flex;
+  gap: 10px;
+}
+
+.right-inner-container {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.right-img {
+  width: 110px;
+}
+
+.right-icon-container {
+  border-radius: 50%;
+  padding: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.right-container-bottom {
+  display: flex;
+  justify-content: center;
+}
+
+.right-bottom-img {
+  width: 300px;
+  transform: rotate(1deg);
+}
+
+/* PARAGRAPH */
+.paragraph-container {
+  width: 70%;
+  max-width: 900px;
+  text-align: center;
+}
+
+.paragraph-container p {
+  font-size: 20px;
+  color: #333;
+  line-height: 1.7;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .home-container {
+    flex-direction: column;
+    gap: 30px;
+  }
+
+  .main-title,
+  .sub-title,
+  .making-shoe {
+    font-size: 48px;
+  }
+
+  .paragraph-container {
+    width: 90%;
+    text-align: center;
+  }
+}

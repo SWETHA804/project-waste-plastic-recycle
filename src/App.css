@@ -1,0 +1,33 @@
+*{
+  margin: 0px;
+}/* GLOBAL RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Prevent Horizontal Scroll */
+html, body {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: hidden;
+  font-family: sans-serif;
+}
+
+/* Smooth UI Look */
+img {
+  max-width: 100%;
+  display: block;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  outline: none;
+}
+
+/* Remove default list styling */
+ul, li {
+  list-style: none;
+}

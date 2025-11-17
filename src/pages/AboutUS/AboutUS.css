@@ -1,0 +1,82 @@
+.about-us-first-container{
+    background-image: url("./THE ROAD TO SUSTAINABILITY STARTS HERE_ GET INVOLVED TODAY 2.png");
+    height: 40vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items:center;
+    color: white;
+}
+
+.inner-img{
+    height: 350px;
+    width: 600px;
+}
+
+
+.about-us-second-container{
+    display: flex;
+    height: 70vh;
+    width: 60%;
+    justify-content: center;
+    align-items: center;
+}
+
+.about-us-inner-container{
+    display: flex;
+    gap: 20px;
+    margin-bottom: 50px;
+}
+
+.about-inner-container{
+    display: flex;
+    flex-direction: column;
+    justify-content: left;
+    align-items: start;
+    margin-top: 10px;
+
+}
+
+.about-us-main-container{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.about-us-inner-container  button{
+    background-color: #008000;
+    color: white;
+    padding: 5px;
+    border-radius: 10px;
+    height: 50px;
+    width: 110px;
+}
+
+.about-us-innn{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 60%;
+    gap: 10px;
+}
+.about-us-innn p{
+    width: 50%;
+}
+
+.aboutus-footer{
+    background-color: black;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.vison-img{
+    height: 520px;
+}
+
+.review-container{
+    display: flex;
+    gap: 10px;
+}

@@ -1,0 +1,60 @@
+.contact-us-container{
+    background-image: url("./Rectangle 98.png");
+    height: 40vh;
+    width: 100%;
+    background-size: cover;
+    display: flex;
+    justify-content: space-around;
+}
+
+.contact-wrapper {
+  position: relative;
+  width: fit-content;  /* or 100% depending on layout */
+}
+
+.image-8 {
+  height: 250px;
+  width: 100%;
+  display: block;
+  object-fit: cover;
+}
+
+.contact-container {
+  position: absolute;
+  top: 50%;          /* center vertically */
+  left: 50%;         /* center horizontally */
+  transform: translate(-50%, -50%);
+  color: white;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  z-index: 10;
+  font-size: 30px;
+  width: 100%;
+}
+
+
+.right-image{
+    height: 620px;
+}
+
+.group-247{
+    display: flex;
+    flex-direction: column;
+    margin-top: 10px;
+    padding: 10px;
+}
+
+.contact-us-first-container{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 60px;
+    gap: 20px;
+    height: 50vh;
+}
+
+.contact-us-first-inner{
+    display: flex;
+    gap: 20px;
+}
